@@ -1,2 +1,2 @@
-# cria-o-e-edi-o-multimedia
+# criacao-edicao-multimedia
 criação e edição multimedia
